@@ -1,0 +1,34 @@
+FatigueSense: cara menjalankan (Windows)
+=========================================
+
+Yang dibutuhkan: Python 3.10 atau lebih baru dari https://www.python.org/downloads/
+Saat install Python, CENTANG "Add python.exe to PATH".
+
+CARA 1: paling mudah (tanpa mengetik)
+  Klik dua kali "Buka FatigueSense (tanpa Anaconda).bat".
+  Pertama kali: library di-install otomatis (butuh internet, beberapa menit).
+  Browser akan terbuka di http://localhost:8501.
+  Jangan tutup jendela hitamnya selama aplikasi dipakai.
+
+CARA 2: lewat PowerShell / terminal VS Code
+  1. Buka PowerShell di folder ini (folder yang berisi app.py).
+  2. Pertama kali saja:
+       py -m venv .venv
+       Set-ExecutionPolicy -Scope CurrentUser RemoteSigned     (ketik Y jika ditanya)
+       .\.venv\Scripts\Activate.ps1
+       pip install -r requirements.txt
+  3. Menjalankan aplikasi:
+       streamlit run app.py
+  4. Lain kali cukup:
+       .\.venv\Scripts\Activate.ps1
+       streamlit run app.py
+  Untuk berhenti: tekan Ctrl+C di PowerShell.
+
+Catatan
+  - Kalau "py" tidak dikenali, ganti dengan "python".
+  - Kalau install xgboost gagal, hapus baris xgboost di requirements.txt lalu ulangi
+    pip install. Aplikasi tetap jalan tanpa xgboost.
+  - Punya Anaconda? Bisa juga klik dua kali "Buka FatigueSense.bat".
+
+Alur pemakaian: Data -> Pemetaan kolom -> Training (klik Latih model)
+-> Stamina board / Lapangan / Analisis sesi (menu kiri).

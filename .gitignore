@@ -1,0 +1,15 @@
+# Lingkungan Python lokal (dibuat ulang otomatis di tiap komputer)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# File hasil / data pribadi
+*.joblib
+*.xlsx
+*.csv
+!requirements.txt
+
+# Sistem
+.DS_Store
+Thumbs.db
