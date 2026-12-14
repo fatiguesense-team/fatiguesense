@@ -1,0 +1,26 @@
+[theme]
+# Tema awal (gelap). Bisa diganti ke terang lewat toggle "Mode gelap" di sidebar.
+# Nilai di sini harus sama dengan PALETTES["dark"] di app.py.
+base = "dark"
+primaryColor = "#8EA2FF"
+backgroundColor = "#16181D"
+secondaryBackgroundColor = "#272B33"
+textColor = "#ECEEF2"
+borderColor = "#2F343D"
+font = "Onest, system-ui, sans-serif"
+baseRadius = "10px"
+
+# Font Onest dipaketkan di static/fonts (tidak perlu internet).
+[[theme.fontFaces]]
+family = "Onest"
+url = "app/static/fonts/onest-latin-wght-normal.woff2"
+weight = "100 900"
+
+[[theme.fontFaces]]
+family = "Onest"
+url = "app/static/fonts/onest-latin-ext-wght-normal.woff2"
+weight = "100 900"
+
+[server]
+maxUploadSize = 50        # MB, batas ukuran file upload
+enableStaticServing = true  # untuk file font di folder static/
